@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.CF_PAGES === "1" ? "https://flortatech.com" : "https://edisonflores.vercel.app")),
   title: "Edison Flores | Ingeniero en Tecnologías de la Información",
   description:
     "Portafolio de Edison Flores: desarrollo web, soporte técnico, visualización de datos y soluciones digitales desde Morona Santiago, Ecuador.",

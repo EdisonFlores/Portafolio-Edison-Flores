@@ -22,6 +22,26 @@ Abre `http://localhost:3000` en el navegador.
 pnpm build
 ```
 
+## Despliegue en Cloudflare Pages
+
+Conecta este repositorio desde Workers & Pages y configura:
+
+- Rama de producción: `main`
+- Comando de compilación: `pnpm build`
+- Directorio de salida: `out`
+- Variables de compilación: `CF_PAGES=1`, `NODE_VERSION=24.14.0`, `PNPM_VERSION=11.9.0`
+- Dominio personalizado: `flortatech.com`
+
+Para comprobar la exportación estática en PowerShell:
+
+```powershell
+$env:CF_PAGES = "1"
+pnpm build
+Remove-Item Env:CF_PAGES
+```
+
+Cloudflare Pages sirve `out/index.html` y los recursos estáticos sin un servidor Next.js. El despliegue existente de Vercel conserva su configuración normal.
+
 ## Contenido principal
 
 - Presentación y perfil profesional
