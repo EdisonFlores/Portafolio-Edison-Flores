@@ -42,6 +42,8 @@ Remove-Item Env:CF_PAGES
 
 Cloudflare Pages sirve `out/index.html` y los recursos estáticos sin un servidor Next.js. El despliegue existente de Vercel conserva su configuración normal.
 
+El proyecto `flortatech` usa carga directa con GitHub Actions: `.github/workflows/cloudflare-pages.yml` compila y publica cada push a `main`, o cuando se ejecuta manualmente. Configura `CLOUDFLARE_ACCOUNT_ID` y `CLOUDFLARE_API_TOKEN` en los secretos de Actions; el token solo requiere permiso de edición de Cloudflare Pages en la cuenta correspondiente. Nunca lo guardes en el código.
+
 ## Contenido principal
 
 - Presentación y perfil profesional
