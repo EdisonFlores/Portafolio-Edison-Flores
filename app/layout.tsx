@@ -15,6 +15,9 @@ export const metadata: Metadata = {
     "Ecuador",
   ],
   authors: [{ name: "Edison Flores" }],
+  alternates: {
+    canonical: "https://flortactech.com/",
+  },
   verification: {
     google: "WX_Q8WmJPBwpoLSF3mRrtiiQ0_Vpd_JfVrfmjyG2Rqs",
   },
