@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 15
     env:
       CF_PAGES: '1'
-      NEXT_PUBLIC_SITE_URL: https://flortatech.com
+      NEXT_PUBLIC_SITE_URL: https://flortactech.com
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:

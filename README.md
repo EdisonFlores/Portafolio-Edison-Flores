@@ -30,7 +30,7 @@ Conecta este repositorio desde Workers & Pages y configura:
 - Comando de compilación: `pnpm build`
 - Directorio de salida: `out`
 - Variables de compilación: `CF_PAGES=1`, `NODE_VERSION=24.14.0`, `PNPM_VERSION=11.9.0`
-- Dominio personalizado: `flortatech.com`
+- Dominio personalizado: `flortactech.com`
 
 Para comprobar la exportación estática en PowerShell:
 
