@@ -127,7 +127,7 @@ const projects: Project[] = [
     description: "Guía digital del transporte público de Macas para consultar líneas, paradas y recorridos con geolocalización sobre mapas interactivos.",
     image: "/project-moronabus.png",
     imageAlt: "Mapa de MoronaBus con una ruta urbana, paradas y opciones de transporte",
-    live: "https://moronabus.vercel.app/",
+    live: "https://moronabus.flortactech.com/",
     technologies: [
       { label: "JavaScript", icon: Braces },
       { label: "Leaflet", icon: MapPinned },
